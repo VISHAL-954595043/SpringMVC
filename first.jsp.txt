@@ -1,0 +1,36 @@
+<%@ taglib prefix="form" uri="http://www.springframework.org/tags/form"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+	pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1 style="text-align: center">registration Page</h1>
+
+	<form:form method="POST" action="registraionSucessful" modelAttribute="userReg">
+
+		<div align="center">
+		<label>Student Name:</label>
+			<form:input path="name" />
+			<br>
+			<br>
+			 <label>course:</label>
+			<form:select path="course">
+				<form:option value="" label=""></form:option>
+				<form:option value="JAVA" label="Java"></form:option>
+				<form:option value="SQL" label="Sql"></form:option>
+				<form:option value="JAVASCRIPT" label="JavaScript"></form:option>
+				<form:option value="SPRING" label="Spring"></form:option>
+			</form:select>
+			<br>
+			<br>
+			<input type="submit" value="SUBMIT">
+		</div>
+
+	</form:form>
+
+</body>
+</html>

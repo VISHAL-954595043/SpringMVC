@@ -1,0 +1,24 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1 align="center">Registration Page Details</h1>
+
+<div align="center">
+
+<c:forEach var="s" items="${userReg}">
+    Id: ${s.id} <br/>
+    Name: ${s.name} <br/>
+    Course: ${s.course} <br/>
+    <hr/>
+</c:forEach>
+
+</div>
+</body>
+</html>
